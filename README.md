@@ -4,7 +4,7 @@ allmodel是一个用于Mine-imator的我的世界人物动画模型。
 ## 联系方式
 
 - 作者：B站@-竹子BAMBOO-
-- BiliBili：https://space.bilibili.com/3493114851363108?spm_id_from=333.1007.0.0
+- 我的B站主页：https://space.bilibili.com/3493114851363108?spm_id_from=333.1007.0.0
 
 ## 许可证
 
